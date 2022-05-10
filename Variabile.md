@@ -6,12 +6,12 @@ Cand declarati o variabila, ea nu este initializata cu nici o valoare.
 Daca doriti sa incrementati valoarea, va trebuii sa ii dati valoarea dorita dupa declarare.  
 
 ## Tipurile acceptate (pana acum)
-int
-float
-double
-string
-bool
-char
+**int**  
+**float**  
+**double**  
+**string**  
+**bool**  
+**char**  
 
 Pentru a declara un vector, pur si simplu adaugati 'v' dupa tipul variabilei.
 Exemplu: charv, intv, etc. Cand declarati un vector, ultimul parametru  
