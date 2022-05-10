@@ -4,6 +4,7 @@ Declararea unei variabile se face in felul urmator:
 # Atentie!
 Cand declarati o variabila, ea nu este initializata cu nici o valoare.  
 Daca doriti sa incrementati valoarea, va trebuii sa ii dati valoarea dorita dupa declarare.  
+Exemplu: x = 0, daca x este intreg, iar daca este string, x = "".  
 
 ## Tipurile acceptate (pana acum)
 **int**  
@@ -22,6 +23,6 @@ Exemplu: declara vect intv 255
 
 Operatiile cu variabile sunt ca si cele din C++.  
 Fie **declara x int**, **x = 0**  
-**x++** - incrementeaza valoarea cu 1, inainte de asta, ea TREBUIE sa aiba o valoare data de voi.  
-**x--** - decrementeaza valoarea cu 1, inainte de asta, ea TREBUIE sa aiba o valoare data de voi.  
+**x++** -> incrementeaza valoarea cu 1, inainte de asta, ea TREBUIE sa aiba o valoare data de voi.  
+**x--** -> decrementeaza valoarea cu 1, inainte de asta, ea TREBUIE sa aiba o valoare data de voi.  
 Lista continua. Documentati-va despre operatiile variabilelor din C++.  
