@@ -1,5 +1,7 @@
 Declararea unei variabile se face in felul urmator:  
-**declara (nume) (tip)**
+**declara (nume) (tip)**  
+
+
 Daca doriti cu tarie sa declarati o variabila in stil C++, o puteti face bine mersi.  
 **int x = 0**
 
