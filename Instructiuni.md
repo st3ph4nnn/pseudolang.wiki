@@ -8,35 +8,41 @@ Pana in momentul actual, exista 4 tipuri de instructiuni.
 daca este echivalent cu if.  
 Exemplu:  
 
-daca x == 0 atunci           SAU        daca x == 0 atunci
-   ...                                      ...
-sfarsit                                 altfel
-                                            x--
-                                        sfarsit
+daca x == 0 atunci  
+   ...  
+sfarsit  
+
+SAU
+
+daca x == 0 atunci
+   ...
+altfel
+   ...
+sfarsit
 
 ## Instructiuni repetitive
 ### cat timp
 cat timp este echivalent cu while
 Exemplu:  
 
-cat timp x == 0 executa
-    ... 
-sfarsit     
+cat timp x == 0 executa  
+    ...  
+sfarsit  
 
 ### pentru
-pentru este echivalent cu for
+pentru este echivalent cu for  
 Exemplu:  
 
-pentru int x = 0, x < 9, x++ executa
-     ...
-sfarsit
+pentru int x = 0, x < 9, x++ executa  
+     ...  
+sfarsit  
 
 ### repeta ... pana cand
-repeta ... pana cand este echivalent cu do while
+repeta ... pana cand este echivalent cu do while  
 Exemplu:  
 
-repeta
-    ...
-pana cand x == 10
+repeta  
+  ...  
+pana cand x == 10  
 
 
