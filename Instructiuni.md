@@ -22,7 +22,7 @@ sfarsit
 
 ## Instructiuni repetitive
 ### cat timp
-cat timp este echivalent cu while
+cat timp este echivalent cu while  
 Exemplu:  
 
 cat timp x == 0 executa  
