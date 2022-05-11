@@ -1,0 +1,1 @@
+Bine ai venit pe documentatia oficiala pentru pseudolang.
